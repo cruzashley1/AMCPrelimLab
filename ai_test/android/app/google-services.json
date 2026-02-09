@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "670744360568",
+    "project_id": "personaai-45a3c",
+    "storage_bucket": "personaai-45a3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670744360568:android:8521c828b3bf017abcdf8d",
+        "android_client_info": {
+          "package_name": "com.company.sugarchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoprZBeQfXivZN-ZFgtrL6kIl3FO4mdbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670744360568:android:39353681d736aa70bcdf8d",
+        "android_client_info": {
+          "package_name": "com.example.ai_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoprZBeQfXivZN-ZFgtrL6kIl3FO4mdbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670744360568:android:7a7b77a3abe8a67bbcdf8d",
+        "android_client_info": {
+          "package_name": "com.example.sugarchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoprZBeQfXivZN-ZFgtrL6kIl3FO4mdbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
